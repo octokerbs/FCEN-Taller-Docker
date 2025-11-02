@@ -22,12 +22,15 @@ docker container ls     # List running containers
 docker image ls         # List local images
 docker images           # List local images
 docker container ls -a  # List all containers
+docker volume ls
 ```
 
 # Remove
 ```bash
 docker rmi <image-tag>      # Remove image by id
 docker rm <container-name>  # Remove container by name
+docker volume rm my_volume_name
+docker volume prune # remove all unused volumes
 ```
 
 # Data
